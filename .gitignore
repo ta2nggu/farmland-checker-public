@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+.env
+
+# Distribution / Build
+build/
+dist/
+
+# Excel Data (개인정보 및 작업 데이터 제외)
+*.xlsx
+*.xls
+!sample.xlsx
+
+# Logs
+*.log
+
+# IDE Settings
+.vscode/
+.idea/
+
+api_keys.json
+
+# API Documentation/Samples
+FarmOpenAPI/
+
+# Legacy test scripts
+legacy/
